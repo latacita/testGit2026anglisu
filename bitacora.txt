@@ -9,4 +9,12 @@
 01	clone
 02	checkout -b DatosPersonales
 03	edit DatosPrueba
-04	edit bitacora
+04	edit bitácora
+05	add + commit
+06	log				No se hace nada, el commit donde se creó la rama
+					es en el que estoy
+07	checkout -b Herramientas
+08	creo archivo y escribo
+09	add + commit y push
+	de la rama DatosPersonales
+	y de Herramientas
