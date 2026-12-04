@@ -1,14 +1,29 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre):González Lavín, Ángel                 %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+01	clone
+02	checkout -b DatosPersonales
+03	edit DatosPrueba
+04	edit bitácora
+05	add + commit
+06	log				El commit donde se crea la rama es el mismo donde
+					se está
+07	checkout -b Herramientas
+08	crear y editar herramientas.txt
+09	add + commit 			En el examen me he confundido con la palabra local y he leído remoto
+					por lo que he hecho un push innecesario y me he dado cuenta tarde
+					ignorar el push
 10	edit herramientas.txt
 11	stash + checkout master
 12	push origin DatosPersonales
 13	Fast-Forward las dos		Master no tiene commits, Datospersonales
 					tiene commit 05 y Herramientas 09
 14	add + commit
+15	checkout Herramientas
+16 	stash apply			se hace apply para conservarlos			
+
