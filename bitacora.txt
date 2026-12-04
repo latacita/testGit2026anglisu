@@ -31,4 +31,7 @@
 	add + commit
 19 	merge DatosPersonales		Hay conflicto, se resuelve
 	add + commit
-20	edit bitacora
+20	edit bitácora
+21	tag -a master -m "FusionTerminada"	Luego me he confundido y he puesto otro tag, ignorarle
+22	push origin FusionTerminada + push origin --tags
+23 	edit + add + commit + push origin --all
