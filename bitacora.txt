@@ -9,4 +9,14 @@
 01	clone
 02	checkout -b DatosPersonales
 03	edit DatosPrueba
-04	edit bitacora
+04	edit bitácora
+05	add + commit
+06	log				El commit donde se crea la rama es el mismo donde
+					se está
+07	checkout -b Herramientas
+08	crear y editar herramientas.txt
+09	add + commit y push
+	de la rama DatosPersonales
+	y de Herramientas
+15	checkout Herramientas
+16 	stash apply			se hace apply para conservarlos			
