@@ -6,3 +6,9 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+10	edit herramientas.txt
+11	stash + checkout master
+12	push origin DatosPersonales
+13	Fast-Forward las dos		Master no tiene commits, Datospersonales
+					tiene commit 05 y Herramientas 09
+14	add + commit
