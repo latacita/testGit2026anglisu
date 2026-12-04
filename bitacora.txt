@@ -26,4 +26,9 @@
 14	add + commit
 15	checkout Herramientas
 16 	stash apply			se hace apply para conservarlos			
-
+17	checkout master
+18	merge Herramientas		Hay conflicto, se resuelve
+	add + commit
+19 	merge DatosPersonales		Hay conflicto, se resuelve
+	add + commit
+20	edit bitacora
